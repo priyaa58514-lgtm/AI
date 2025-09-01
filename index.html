@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Priya Bakery</title>
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: 'Quicksand', sans-serif;
+      color: #b2226a;
+    }
+    h1, .navbar-brand {
+      font-family: 'Pacifico', cursive;
+      color: #d6336c;
+    }
+    .btn-pink {
+      background-color: #ff66a3;
+      color: white;
+      border-radius: 30px;
+      transition: background-color 0.3s;
+    }
+    .btn-pink:hover {
+      background-color: #d6336c;
+    }
+    .card {
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(214, 51, 108, 0.2);
+      background: #fff0f6;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .footer {
+      background-color: #d6336c;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">Priya Bakery</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-2">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link" href="#products">Products</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-5 bg-white">
+    <div class="container">
+      <h1 class="display-4 mb-3">Welcome to Priya Bakery</h1>
+      <p class="lead mb-4">Freshly baked with love, just for you 💖</p>
+      <a href="#products" class="btn btn-pink btn-lg">Explore Our Treats</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Our Delicious Products</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1562440499-3f9894ef9396?auto=format&fit=crop&w=600&q=80"
+              class="card-img-top rounded-top"
+              alt="Cupcakes"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Cute Cupcakes</h5>
+              <p class="card-text">Delightful flavors with adorable designs.</p>
+              <a href="#" class="btn btn-pink">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1505253210343-752f6a04f0f9?auto=format&fit=crop&w=600&q=80"
+              class="card-img-top rounded-top"
+              alt="Cookies"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Sweet Cookies</h5>
+              <p class="card-text">Freshly baked with love and the finest ingredients.</p>
+              <a href="#" class="btn btn-pink">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80"
+              class="card-img-top rounded-top"
+              alt="Cakes"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Romantic Cakes</h5>
+              <p class="card-text">Perfect for your special moments and celebrations.</p>
+              <a href="#" class="btn btn-pink">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="text-center mb-4">About Priya Bakery</h2>
+      <p class="text-center mx-auto" style="max-width: 700px;">
+        At Priya Bakery, every treat is made with love and passion. We believe in creating not only delicious baked goods but also moments filled with joy and sweetness. From cupcakes to custom cakes, we make your sweetest dreams come true.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Get In Touch</h2>
+      <form class="mx-auto" style="max-width: 500px;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" placeholder="Your name" />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="email" placeholder="name@example.com" />
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="4" placeholder="Your message here"></textarea>
+        </div>
+        <button type="submit" class="btn btn-pink w-100">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    &copy; 2025 Priya Bakery | Made with 💖 and Bootstrap
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+</body>
+</html>
